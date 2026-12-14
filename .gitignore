@@ -1,0 +1,10 @@
+node_modules/
+backups/
+state/
+tmp/
+*.asar
+*.asar.*
+*.bak
+*.tmp
+*.log
+.DS_Store

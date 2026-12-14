@@ -1,0 +1,48 @@
+{
+  "name": "antigravity-zh-patch",
+  "version": "0.1.0",
+  "description": "Security-first, upgrade-resilient Chinese localization patcher for Google Antigravity 2.40 (Windows Desktop)",
+  "type": "module",
+  "bin": {
+    "agy-zh": "./src/cli/index.mjs"
+  },
+  "scripts": {
+    "inspect": "node ./src/cli/index.mjs inspect",
+    "status": "node ./src/cli/index.mjs status",
+    "apply": "node ./src/cli/index.mjs apply",
+    "restore": "node ./src/cli/index.mjs restore",
+    "audit:dict": "node ./src/tools/dict-audit.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pacinoxiey/antigravity-zh-patch.git"
+  },
+  "homepage": "https://github.com/pacinoxiey/antigravity-zh-patch#readme",
+  "bugs": {
+    "url": "https://github.com/pacinoxiey/antigravity-zh-patch/issues"
+  },
+  "keywords": [
+    "antigravity",
+    "localization",
+    "i18n",
+    "chinese",
+    "zh-cn",
+    "electron"
+  ],
+  "files": [
+    "src",
+    "dictionaries",
+    "config",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@electron/asar": "^4.0.0",
+    "@electron/fuses": "^2.0.0"
+  }
+}

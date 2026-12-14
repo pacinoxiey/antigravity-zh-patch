@@ -1,0 +1,57 @@
+{
+  "appName": "Antigravity",
+  "executableNames": [
+    "Antigravity.exe"
+  ],
+  "defaultCandidateDirs": [
+    "%LOCALAPPDATA%\\Programs\\Antigravity",
+    "%LOCALAPPDATA%\\Programs\\antigravity",
+    "%LOCALAPPDATA%\\Antigravity",
+    "%PROGRAMFILES%\\Antigravity"
+  ],
+  "asarRelativePaths": [
+    "resources\\app.asar"
+  ],
+  "preloadCandidates": [
+    "dist/preload.js",
+    "dist/preload/index.js",
+    "out/preload.js",
+    "out/preload/index.js",
+    "preload.js"
+  ],
+  "injectionMarkers": {
+    "begin": "/* __AGY_ZH_BEGIN__ */",
+    "end": "/* __AGY_ZH_END__ */"
+  },
+  "runtime": {
+    "maxTextLength": 260,
+    "allowedAttributes": [
+      "aria-label",
+      "title",
+      "placeholder",
+      "data-placeholder"
+    ],
+    "protectedSelectors": [
+      "code",
+      "pre",
+      "input",
+      "textarea",
+      "select",
+      "option",
+      "script",
+      "style",
+      "noscript",
+      "svg",
+      "canvas",
+      "[contenteditable='true']",
+      "[contenteditable='']",
+      ".monaco-editor",
+      ".view-lines",
+      "[data-markdown-root]",
+      ".markdown-body",
+      ".prose",
+      ".xterm",
+      "[data-agy-zh-ignore]"
+    ]
+  }
+}

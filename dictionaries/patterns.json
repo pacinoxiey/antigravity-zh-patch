@@ -1,0 +1,320 @@
+[
+  {
+    "id": "quota-resets-in",
+    "prefix": "Out of quota",
+    "regex": "^Out of quota\\s*·\\s*resets in\\s+([A-Za-z0-9 ]{1,32})$",
+    "template": "配额已用尽 · $1 后重置",
+    "sample": "Out of quota · resets in 2h 15m",
+    "expected": "配额已用尽 · 2h 15m 后重置"
+  },
+  {
+    "id": "five-hour-limit-refresh-hm",
+    "prefix": "You have used some of your 5-hour limit",
+    "regex": "^You have used some of your 5-hour limit, it will fully refresh in (\\d{1,2}) hours?, (\\d{1,2}) minutes?\\.$",
+    "template": "你已使用部分 5 小时额度，将在 $1 小时 $2 分钟后完全重置。",
+    "sample": "You have used some of your 5-hour limit, it will fully refresh in 4 hours, 21 minutes.",
+    "expected": "你已使用部分 5 小时额度，将在 4 小时 21 分钟后完全重置。"
+  },
+  {
+    "id": "five-hour-limit-refresh",
+    "prefix": "You have used some of your 5-hour limit",
+    "regex": "^You have used some of your 5-hour limit, it will fully refresh in ([A-Za-z0-9, ]{1,48})\\.$",
+    "template": "你已使用部分 5 小时额度，将在 $1 后完全重置。",
+    "sample": "You have used some of your 5-hour limit, it will fully refresh in 45 minutes.",
+    "expected": "你已使用部分 5 小时额度，将在 45 minutes 后完全重置。"
+  },
+  {
+    "id": "weekly-limit-refresh-dh",
+    "prefix": "You have used some of your weekly limit",
+    "regex": "^You have used some of your weekly limit, it will fully refresh in (\\d{1,2}) days?, (\\d{1,2}) hours?\\.$",
+    "template": "你已使用部分每周额度，将在 $1 天 $2 小时后完全重置。",
+    "sample": "You have used some of your weekly limit, it will fully refresh in 6 days, 23 hours.",
+    "expected": "你已使用部分每周额度，将在 6 天 23 小时后完全重置。"
+  },
+  {
+    "id": "weekly-limit-refresh",
+    "prefix": "You have used some of your weekly limit",
+    "regex": "^You have used some of your weekly limit, it will fully refresh in ([A-Za-z0-9, ]{1,48})\\.$",
+    "template": "你已使用部分每周额度，将在 $1 后完全重置。",
+    "sample": "You have used some of your weekly limit, it will fully refresh in 2 days.",
+    "expected": "你已使用部分每周额度，将在 2 days 后完全重置。"
+  },
+  {
+    "id": "files-changed-count",
+    "prefix": "Files Changed",
+    "regex": "^Files Changed\\s*\\((\\d{1,6})\\)$",
+    "template": "已变更文件 ($1)",
+    "sample": "Files Changed (12)",
+    "expected": "已变更文件 (12)"
+  },
+  {
+    "id": "files-changed-lower",
+    "prefix": "",
+    "regex": "^(\\d{1,6})\\s+files?\\s+changed$",
+    "template": "已变更 $1 个文件",
+    "sample": "20 files changed",
+    "expected": "已变更 20 个文件"
+  },
+  {
+    "id": "steps-ratio-show-plan",
+    "prefix": "",
+    "regex": "^(\\d{1,4})/(\\d{1,4})\\s+steps\\.\\s+Show plan$",
+    "template": "$1/$2 步 · 查看计划",
+    "sample": "6/6 steps. Show plan",
+    "expected": "6/6 步 · 查看计划"
+  },
+  {
+    "id": "steps-ratio",
+    "prefix": "",
+    "regex": "^(\\d{1,4})/(\\d{1,4})\\s+steps$",
+    "template": "$1/$2 步",
+    "sample": "6/6 steps",
+    "expected": "6/6 步"
+  },
+  {
+    "id": "relative-minutes-ago",
+    "prefix": "",
+    "regex": "^(\\d{1,4})m\\s+ago$",
+    "template": "$1 分钟前",
+    "sample": "11m ago",
+    "expected": "11 分钟前"
+  },
+  {
+    "id": "relative-hours-ago",
+    "prefix": "",
+    "regex": "^(\\d{1,4})h\\s+ago$",
+    "template": "$1 小时前",
+    "sample": "3h ago",
+    "expected": "3 小时前"
+  },
+  {
+    "id": "relative-days-ago",
+    "prefix": "",
+    "regex": "^(\\d{1,4})d\\s+ago$",
+    "template": "$1 天前",
+    "sample": "2d ago",
+    "expected": "2 天前"
+  },
+  {
+    "id": "compact-months",
+    "prefix": "",
+    "regex": "^(\\d{1,3})mo$",
+    "template": "$1 个月前",
+    "sample": "2mo",
+    "expected": "2 个月前"
+  },
+  {
+    "id": "voice-index-label",
+    "prefix": "",
+    "regex": "^([A-Za-z]{2,24}),\\s+voice\\s+(\\d{1,3})\\s+of\\s+(\\d{1,3})$",
+    "template": "$1（语音 $2 / $3）",
+    "sample": "Fola, voice 1 of 9",
+    "expected": "Fola（语音 1 / 9）"
+  },
+  {
+    "id": "subagents-running-count",
+    "prefix": "Running",
+    "regex": "^Running\\s+(\\d{1,4})\\s+tasks?$",
+    "template": "正在运行 $1 个任务",
+    "sample": "Running 3 tasks",
+    "expected": "正在运行 3 个任务"
+  },
+  {
+    "id": "steps-progress",
+    "prefix": "Step",
+    "regex": "^Step\\s+(\\d{1,4})\\s+of\\s+(\\d{1,4})$",
+    "template": "第 $1 / $2 步",
+    "sample": "Step 2 of 6",
+    "expected": "第 2 / 6 步"
+  },
+  {
+    "id": "turn-progress",
+    "prefix": "Turn",
+    "regex": "^Turn\\s+(\\d{1,4})\\s+of\\s+(\\d{1,4})$",
+    "template": "第 $1 / $2 轮",
+    "sample": "Turn 2 of 7",
+    "expected": "第 2 / 7 轮"
+  },
+  {
+    "id": "thought-for-duration",
+    "prefix": "Thought for",
+    "regex": "^Thought for\\s+([A-Za-z0-9 ]{1,24})$",
+    "template": "已思考 $1",
+    "sample": "Thought for 13s",
+    "expected": "已思考 13s"
+  },
+  {
+    "id": "worked-for-with-updates",
+    "prefix": "Worked for",
+    "regex": "^Worked for\\s+([A-Za-z0-9]{1,12}(?:\\s+[A-Za-z0-9]{1,12})?)\\s*·\\s*(\\d{1,4})\\s+updates?$",
+    "template": "已执行 $1 · $2 次更新",
+    "sample": "Worked for 2m · 1 update",
+    "expected": "已执行 2m · 1 次更新"
+  },
+  {
+    "id": "worked-for-duration",
+    "prefix": "Worked for",
+    "regex": "^Worked for\\s+([A-Za-z0-9 ]{1,24})$",
+    "template": "已执行 $1",
+    "sample": "Worked for 27s",
+    "expected": "已执行 27s"
+  },
+  {
+    "id": "show-breakdowns",
+    "prefix": "Show",
+    "regex": "^Show\\s+(\\d{1,4})\\s+breakdowns?$",
+    "template": "展开 $1 项明细",
+    "sample": "Show 7 breakdowns",
+    "expected": "展开 7 项明细"
+  },
+  {
+    "id": "updated-ago-minutes",
+    "prefix": "Updated",
+    "regex": "^Updated\\s+(\\d{1,4})\\s+minutes?\\s+ago$",
+    "template": "$1 分钟前更新",
+    "sample": "Updated 5 minutes ago",
+    "expected": "5 分钟前更新"
+  },
+  {
+    "id": "app-version-label",
+    "prefix": "Version",
+    "regex": "^Version\\s+([0-9A-Za-z._-]{1,32})$",
+    "template": "版本 $1",
+    "sample": "Version 2.40.0",
+    "expected": "版本 2.40.0"
+  },
+  {
+    "id": "your-plan-label",
+    "prefix": "Your plan:",
+    "regex": "^Your plan:\\s+(.{1,48})$",
+    "template": "当前订阅：$1",
+    "sample": "Your plan: Google AI Pro",
+    "expected": "当前订阅：Google AI Pro"
+  },
+  {
+    "id": "send-feedback-as",
+    "prefix": "Send feedback as",
+    "regex": "^Send feedback as\\s+([^\\s]{1,80})$",
+    "template": "以 $1 身份提交反馈",
+    "sample": "Send feedback as user@example.com",
+    "expected": "以 user@example.com 身份提交反馈"
+  },
+  {
+    "id": "greeting-build-today",
+    "prefix": "Hey",
+    "regex": "^Hey\\s+([^,]{1,40}),\\s+what should we build today\\?$",
+    "template": "你好 $1，今天想构建什么？",
+    "sample": "Hey xie, what should we build today?",
+    "expected": "你好 xie，今天想构建什么？"
+  },
+  {
+    "id": "load-older-messages-count",
+    "prefix": "Load older messages,",
+    "regex": "^Load older messages,\\s+showing\\s+(\\d{1,6})\\s+of\\s+(\\d{1,6})$",
+    "template": "加载更早的消息（当前显示 $1 / $2）",
+    "sample": "Load older messages, showing 50 of 167",
+    "expected": "加载更早的消息（当前显示 50 / 167）"
+  },
+  {
+    "id": "plugin-prefix-label",
+    "prefix": "Plugin:",
+    "regex": "^Plugin:\\s+([A-Za-z0-9._-]{1,48})$",
+    "template": "插件：$1",
+    "sample": "Plugin: gdocs",
+    "expected": "插件：gdocs"
+  },
+  {
+    "id": "project-prefix-label",
+    "prefix": "Project:",
+    "regex": "^Project:\\s+(.{1,64})$",
+    "template": "项目：$1",
+    "sample": "Project: btok",
+    "expected": "项目：btok"
+  },
+  {
+    "id": "mcp-tools-tokens",
+    "prefix": "Mcp Tools:",
+    "regex": "^Mcp Tools:\\s+([0-9,]{1,16})\\s+tokens$",
+    "template": "MCP 工具：$1 tokens",
+    "sample": "Mcp Tools: 993 tokens",
+    "expected": "MCP 工具：993 tokens"
+  },
+  {
+    "id": "skills-tokens",
+    "prefix": "Skills:",
+    "regex": "^Skills:\\s+([0-9,]{1,16})\\s+tokens$",
+    "template": "技能：$1 tokens",
+    "sample": "Skills: 1,381 tokens",
+    "expected": "技能：1,381 tokens"
+  },
+  {
+    "id": "select-model-current",
+    "prefix": "Select model, current:",
+    "regex": "^Select model,\\s+current:\\s+(.{1,64})$",
+    "template": "选择模型，当前：$1",
+    "sample": "Select model, current: Gemini 4 Neon High",
+    "expected": "选择模型，当前：Gemini 4 Neon High"
+  },
+  {
+    "id": "select-project-current",
+    "prefix": "Select project, current:",
+    "regex": "^Select project,\\s+current:\\s+(.{1,64})$",
+    "template": "选择项目，当前：$1",
+    "translateGroups": true,
+    "sample": "Select project, current: No Project",
+    "expected": "选择项目，当前：无项目"
+  },
+  {
+    "id": "agent-runs-current",
+    "prefix": "Where the agent runs, current:",
+    "regex": "^Where the agent runs,\\s+current:\\s+(.{1,48})$",
+    "template": "智能体运行位置，当前：$1",
+    "translateGroups": true,
+    "sample": "Where the agent runs, current: This Computer",
+    "expected": "智能体运行位置，当前：本机"
+  },
+  {
+    "id": "agent-permissions-preset-current",
+    "prefix": "Agent permissions preset selector, current:",
+    "regex": "^Agent permissions preset selector,\\s+current:\\s+(.{1,48})$",
+    "template": "智能体权限预设，当前：$1",
+    "translateGroups": true,
+    "sample": "Agent permissions preset selector, current: Auto",
+    "expected": "智能体权限预设，当前：自动"
+  },
+  {
+    "id": "use-voice-name",
+    "prefix": "Use",
+    "regex": "^Use\\s+([A-Z][a-z]{1,20})$",
+    "template": "使用音色 $1",
+    "sample": "Use Fola",
+    "expected": "使用音色 Fola"
+  },
+  {
+    "id": "add-shortcut-for",
+    "prefix": "Add shortcut for",
+    "regex": "^Add shortcut for\\s+(.{1,80})$",
+    "template": "为「$1」添加快捷键",
+    "translateGroups": true,
+    "sample": "Add shortcut for New Conversation",
+    "expected": "为「新建对话」添加快捷键"
+  },
+  {
+    "id": "remove-shortcut-for",
+    "prefix": "Remove shortcut",
+    "regex": "^Remove shortcut\\s+([^\\s]{1,32})\\s+for\\s+(.{1,80})$",
+    "template": "移除「$2」的快捷键 $1",
+    "translateGroups": true,
+    "sample": "Remove shortcut Ctrl+N for New Conversation",
+    "expected": "移除「新建对话」的快捷键 Ctrl+N"
+  },
+  {
+    "id": "shortcut-for",
+    "prefix": "Shortcut",
+    "regex": "^Shortcut\\s+([^\\s]{1,32})\\s+for\\s+(.{1,80})$",
+    "template": "「$2」的快捷键 $1",
+    "translateGroups": true,
+    "sample": "Shortcut Ctrl+N for New Conversation",
+    "expected": "「新建对话」的快捷键 Ctrl+N"
+  }
+]
