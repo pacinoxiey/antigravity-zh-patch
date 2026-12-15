@@ -1,7 +1,7 @@
 {
   "name": "antigravity-zh-patch",
-  "version": "0.1.0",
-  "description": "Security-first, upgrade-resilient Chinese localization patcher for Google Antigravity 2.40 (Windows Desktop)",
+  "version": "0.1.1",
+  "description": "Security-first, upgrade-resilient Chinese localization patcher for Google Antigravity Desktop (v2.40.x - v2.41.x)",
   "type": "module",
   "bin": {
     "agy-zh": "./src/cli/index.mjs"
